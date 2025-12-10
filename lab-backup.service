@@ -1,0 +1,11 @@
+[Unit]
+Description=Lab Backup Script (Rich's backup automation)
+Wants=lab-backup.timer
+
+[Service]
+Type=oneshot
+ExecStart=/root/linux-server-administration-scripts/lab-backup.sh
+
+[Install]
+WantedBy=multi-user.target
+
